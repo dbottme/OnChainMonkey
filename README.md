@@ -28,7 +28,7 @@ OCM is a multi-chain family of collections. The original 10k collection (Genesis
 |---|---|---|
 | **OCM Genesis (ETH)** | The original 10k fully on-chain SVG collection from September 2021. Can be teleburned to upgrade to the Bitcoin OCM Genesis. | [OpenSea](https://opensea.io/collection/onchainmonkey) |
 | **OCM Dessert** | Free airdrop to Genesis holders. A Genesis "eats" its Dessert to mint a Karma — D1 → Karma1, D2 → Karma2. | [OpenSea](https://opensea.io/collection/ocm-dessert) |
-| **OCM Karma** | Membership token created by burning Dessert with Genesis. Grants Monkeyverse access, DAO voting, Missions, and Banana token rewards. | [OpenSea](https://opensea.io/collection/karma-monkey) |
+| **OCM Karma** | Created by burning Dessert with Genesis. Grants Monkeyverse access, Missions, and Banana token rewards. | [OpenSea](https://opensea.io/collection/karma-monkey) |
 
 ## Related repositories
 
